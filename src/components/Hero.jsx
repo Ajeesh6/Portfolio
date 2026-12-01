@@ -3,46 +3,45 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight, Download, Terminal } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
 
+
 const CODE_TOKENS = [
   { text: 'const', className: 'text-[#C084FC]' },
   { text: ' ', className: '' },
   { text: 'developer', className: 'text-[#60A5FA]' },
   { text: ' = ', className: 'text-slate-400' },
   { text: '{\n', className: 'text-slate-300' },
+
   { text: '  name', className: 'text-slate-300' },
   { text: ': ', className: 'text-slate-400' },
   { text: "'Ajeesh VS'", className: 'text-emerald-300' },
   { text: ',\n', className: 'text-slate-400' },
+
   { text: '  role', className: 'text-slate-300' },
   { text: ': ', className: 'text-slate-400' },
   { text: "'Full Stack Developer'", className: 'text-emerald-300' },
-  { text: ',\n\n', className: 'text-slate-400' },
+  { text: ',\n', className: 'text-slate-400' },
+
+
   { text: '  stack', className: 'text-slate-300' },
-  { text: ': [\n', className: 'text-slate-400' },
-  { text: "    'React'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: "    'Angular'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: "    'Node.js'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: "    'MongoDB'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: '  ],\n\n', className: 'text-slate-400' },
+  { text: ': [', className: 'text-slate-400' },
+  { text: "'React.js', 'Angular', 'Node.js', 'Express',\n", className: 'text-emerald-300' },
+  { text: "'MongoDB'", className: 'text-emerald-300' },
+  { text: '],\n', className: 'text-slate-400' },
+
   { text: '  focus', className: 'text-slate-300' },
-  { text: ': [\n', className: 'text-slate-400' },
-  { text: "    'Frontend Development'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: "    'Backend Development'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: "    'Building Web Applications'", className: 'text-emerald-300' },
-  { text: ',\n', className: 'text-slate-400' },
-  { text: '  ],\n', className: 'text-slate-400' },
+  { text: ': [', className: 'text-slate-400' },
+  { text: "'Frontend Development', 'Backend Development',\n    ", className: 'text-emerald-300' },
+  { text: "'Web Applications'", className: 'text-emerald-300' },
+  { text: '],\n', className: 'text-slate-400' },
+
   { text: '};\n\n', className: 'text-slate-300' },
+
   { text: 'export default', className: 'text-[#C084FC]' },
   { text: ' ', className: '' },
   { text: 'developer', className: 'text-[#60A5FA]' },
   { text: ';', className: 'text-slate-400' },
 ];
+
 
 const TOTAL_CODE_CHARS = CODE_TOKENS.reduce(
   (sum, token) => sum + token.text.length,
