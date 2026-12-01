@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1022" />
+      <stop offset="100%" stop-color="#131B36" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg1)" />
+  <circle cx="240" cy="140" r="220" fill="#7C3AED" opacity="0.12" />
+  <circle cx="1040" cy="580" r="240" fill="#3B82F6" opacity="0.12" />
+  <rect x="64" y="64" width="1152" height="592" rx="20" fill="none" stroke="#334155" stroke-dasharray="10 10" stroke-width="2" />
+  <rect x="490" y="250" width="300" height="36" rx="18" fill="url(#acc1)" opacity="0.2" stroke="#7C3AED" stroke-opacity="0.5" />
+  <text x="640" y="274" text-anchor="middle" fill="#C4B5FD" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">SCREENSHOT PLACEHOLDER (16:9)</text>
+  <text x="640" y="355" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="700">MediSlot</text>
+  <text x="640" y="405" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="22">Doctor Appointment Booking System</text>
+  <text x="640" y="470" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="16">Replace public/images/projects/medislot-placeholder.svg</text>
+</svg>
