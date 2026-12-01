@@ -121,7 +121,7 @@ export const PROJECTS = [
 export const EXPERIENCE = [
   {
     role: 'Full Stack Developer Intern',
-    company: 'Luminat Technolab',
+    company: 'Luminar Technolab',
     location: 'Kochi',
     period: 'November 2022 – May 2023',
     highlights: [
